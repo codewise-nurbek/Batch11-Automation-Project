@@ -1,0 +1,17 @@
+
+
+switch (numberOfDoor) {
+    case 1:
+        // Code to run if expression matches 1
+        break;
+    case 2:
+        // Code to run if expression matches 2
+        break;
+    case 3:
+        // Code to run if expression matches 3
+        break;
+    default:
+        // Code to run if no cases match
+        break;
+}
+
